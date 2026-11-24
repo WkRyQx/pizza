@@ -9,6 +9,7 @@ session_start();
     <title>Paprika Pizza</title>
     <link rel="icon" type="image/x-icon" href="pizza_logo.png">
     <link rel="stylesheet" href="etlap.css">
+    <script src="etlap.js" defer></script>
 </head>
 <body>
 
@@ -33,17 +34,28 @@ session_start();
         <h1>Kézműves Étlapunk</h1>
         <p>Minden ételünk válogatott, prémium alapanyagokból készül, hagyományos receptek alapján.</p>
 
-        <div class="categories">
-            <button class="selected">Pizzák</button>
-            <button>Italok</button>
+        <div class="categories" role="group" aria-label="Ételkategóriák">
+            <button
+                type="button"
+                class="selected"
+                data-category="pizzak"
+                aria-controls="menu-items"
+                aria-pressed="true"
+            >Pizzák</button>
+            <button
+                type="button"
+                data-category="italok"
+                aria-controls="menu-items"
+                aria-pressed="false"
+            >Italok</button>
         </div>
     </section>
 
-    <section class="pizza-grid">
-        <article class="pizza-card">
+    <section class="menu-grid" id="menu-items" aria-live="polite">
+        <article class="menu-card">
             <img src="141f2ed8-597a-47e0-8365-ca0a81fb0192.png" alt="Margherita Classica">
-            <div class="pizza-content">
-                <div class="pizza-title">
+            <div class="menu-content">
+                <div class="menu-title">
                     <h2>Margherita Classica</h2>
                     <strong>2 490 Ft</strong>
                 </div>
@@ -51,10 +63,10 @@ session_start();
             </div>
         </article>
 
-        <article class="pizza-card">
+        <article class="menu-card">
             <img src="fuevlm.png" alt="Quattro Formaggi">
-            <div class="pizza-content">
-                <div class="pizza-title">
+            <div class="menu-content">
+                <div class="menu-title">
                     <h2>Quattro Formaggi</h2>
                     <strong>3 290 Ft</strong>
                 </div>
@@ -62,10 +74,10 @@ session_start();
             </div>
         </article>
 
-        <article class="pizza-card">
+        <article class="menu-card">
             <img src="prprppp_pizza.png" alt="Prosciutto di Parma">
-            <div class="pizza-content">
-                <div class="pizza-title">
+            <div class="menu-content">
+                <div class="menu-title">
                     <h2>Prosciutto di Parma</h2>
                     <strong>3 690 Ft</strong>
                 </div>
@@ -73,10 +85,10 @@ session_start();
             </div>
         </article>
 
-        <article class="pizza-card">
+        <article class="menu-card">
             <img src="fuefasz_pizza.png" alt="Diavola">
-            <div class="pizza-content">
-                <div class="pizza-title">
+            <div class="menu-content">
+                <div class="menu-title">
                     <h2>Diavola</h2>
                     <strong>3 190 Ft</strong>
                 </div>
@@ -84,10 +96,10 @@ session_start();
             </div>
         </article>
 
-        <article class="pizza-card">
+        <article class="menu-card">
             <img src="nagypizza.png" alt="Tartufо e Funghi">
-            <div class="pizza-content">
-                <div class="pizza-title">
+            <div class="menu-content">
+                <div class="menu-title">
                     <h2>Tartufo e Funghi</h2>
                     <strong>3 890 Ft</strong>
                 </div>
@@ -95,10 +107,10 @@ session_start();
             </div>
         </article>
 
-        <article class="pizza-card">
+        <article class="menu-card">
             <img src="pizza.png" alt="Vegetariana">
-            <div class="pizza-content">
-                <div class="pizza-title">
+            <div class="menu-content">
+                <div class="menu-title">
                     <h2>Vegetariana</h2>
                     <strong>2 990 Ft</strong>
                 </div>

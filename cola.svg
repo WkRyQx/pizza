@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#f3f5f8"/>
+  <ellipse cx="320" cy="314" rx="92" ry="15" fill="#d9dde4"/>
+  <path d="M288 54h64v34l22 30v157c0 20-16 36-36 36h-36c-20 0-36-16-36-36V118l22-30z" fill="#631d24"/>
+  <path d="M288 54h64v34h-64z" fill="#a72d35"/>
+  <rect x="282" y="46" width="76" height="16" rx="5" fill="#d94b43"/>
+  <path d="M266 162h108v72H266z" fill="#fff"/>
+  <text x="320" y="207" fill="#a72d35" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">KÓLA</text>
+</svg>

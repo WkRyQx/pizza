@@ -1,4 +1,5 @@
 <?php
+session_start();
 if (!isset($_SESSION['user_szerepkor'])) {
     header("Location: login.php");
     exit();
@@ -26,6 +27,7 @@ if (!isset($_SESSION['user_szerepkor'])) {
             <a href="#">Rendelés</a>
             <a href="#">Kapcsolat</a>
             <a href="#">Kosár (0)</a>
+            <a href="kijelentkezes.php">Kijelentkezés</a>
         </nav>
     </header>
 

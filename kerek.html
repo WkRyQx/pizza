@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="kerek.css">
+    <title>Spin Wheel</title>
+</head>
+
+<body>
+    
+ 
+    <header>
+        <div class="logo">
+            <a href="kezdolap.php">
+                <img src="pizza_logo.png" alt="Paprika Pizza Logo" height="30">
+            </a>
+        </div>
+
+        <nav class="nav-links">
+            <a href="etlap.php">Étlap</a>
+            <a href="megrendeles.php">Rendelés</a>
+            <a href="#">Kapcsolat</a>
+            <a href="megrendeles.php">Kosár (0)</a>
+            <a href="kijelentkezes.php">Kijelentkezés</a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="igazitas">
+            <div class="prize-list">
+                <span class="prize-badge" data-prize="5%">5%</span>
+                <span class="prize-badge" data-prize="10%">10%</span>
+                <span class="prize-badge" data-prize="15%">15%</span>
+                <span class="prize-badge" data-prize="30%">30%</span>
+                <span class="prize-badge" data-prize="Nem nyertél">Nem nyertél</span>
+            </div>
+            
+            <h4 style="color: orange;"><b>Napi szerencse</b></h4>
+            <h1>Pörgesd meg és nyerj kupont!</h1>
+            <h5 style="color: rgb(156, 156, 156);">
+                Egy pörgetés, öt lehetséges eredmény: 5%, 10%, 15% vagy <br>
+                akár 30% kedvezmény. Ha most nem nyersz, <br>
+                holnap újra próbálkozhatsz. <br><br>
+                A nyert kupon a fiókodban jelenik meg.
+            </h5>
+        </div>
+
+        <div class="card">
+            <div class="wheel-wrapper">
+                <span class="arrow"></span>
+                <div class="container">
+                    <button id="spin">Spin</button>
+                    <div class="one" data-prize="Nem nyertél">Nem nyert</div>
+                    <div class="two" data-prize="15%">15%</div>
+                    <div class="three" data-prize="5%">5%</div>
+                    <div class="four" data-prize="10%">10%</div>
+                    <div class="five" data-prize="Nem nyertél">Nem nyert</div>
+                    <div class="six" data-prize="30%">30%</div>
+                </div>
+            </div>
+            <button class="cta-btn" type="button">Megpörgetem</button>
+            <p class="info-text">Ma még 1 pörgetésed van</p>
+        </div>
+    </main>
+
+    <script src="kerek.js"></script>
+</body>
+</html>

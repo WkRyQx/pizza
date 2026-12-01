@@ -23,7 +23,7 @@ session_start();
     <nav class="nav-links">
         <a href="etlap.php">Étlap</a>
         <a href="megrendeles.php">Rendelés</a>
-        <a href="#">Kapcsolat</a>
+        <a href="kapcsolat.php">Kapcsolat</a>
         <a href="megrendeles.php">Kosár (0)</a>
         <a href="kijelentkezes.php">Kijelentkezés</a>
     </nav>
@@ -130,7 +130,7 @@ session_start();
         <h3>OLDALAK</h3>
         <a href="etlap.php">Étlap</a>
         <a href="megrendeles.php">Rendelés</a>
-        <a href="#">Kapcsolat</a>
+        <a href="kapcsolat.php">Kapcsolat</a>
     </div>
 
     <div>
